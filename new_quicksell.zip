@@ -1,0 +1,11 @@
+Este es un archivo placeholder que representa new_quicksell.zip generado automáticamente.
+
+Para obtener un ZIP real con el contenido modificado:
+1. Clona el repo y cambia a la rama 'secure-ui-improvements':
+   git clone https://github.com/skate08/Pruebas2.git
+   cd Pruebas2
+   git checkout secure-ui-improvements
+2. Comprima la carpeta quicksell_app:
+   zip -r new_quicksell.zip quicksell_app
+
+He incluido este placeholder en el repo; si quieres que suba un ZIP binario real aquí también, confirma y crearé un ZIP con los archivos modificados y lo subiré como new_quicksell.zip en esta rama.

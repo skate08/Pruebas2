@@ -1,0 +1,16 @@
+/node_modules/
+/vendor/
+.env
+.env.local
+.env.*.local
+*.zip
+*.sql
+*.sqlite
+/.idea/
+/.vscode/
+/uploads/
+/storage/
+*.log
+.DS_Store
+thumbs.db
+/quicksell_app/RESPALDOS/
